@@ -1,17 +1,20 @@
-# DevOps Bangla
+# 🇧🇩 DevOps Bangla
 
-A from-zero DevOps learning guide written in Banglish (Bangla in Roman script), covering ~80% of core DevOps topics — from Linux fundamentals to AWS.
+A beginner-friendly DevOps learning guide written primarily in **Banglish (Bangla in Roman script)**, designed to make core infrastructure concepts easier to approach while keeping commands, configuration, and technical terms easy to search and copy.
 
-## Why Banglish
+The guide moves from Linux fundamentals to cloud infrastructure and is being expanded with practical labs, cheatsheets, quizzes, diagrams, and troubleshooting exercises.
 
-A complete, structured DevOps curriculum in Bangla is hard to find. Most learning material for Bangladeshi/Bengali-speaking beginners is either in English (a barrier for many self-taught learners) or scattered across informal Bangla posts with no coherent path. This guide is written in Banglish — Bangla explained using the Roman alphabet — because it reads naturally to Bangla speakers while staying easy to type, search, and copy-paste alongside code. It was put together while learning DevOps hands-on, chapter by chapter, from Linux basics through to cloud infrastructure.
+## Who this is for
 
-One chapter, [08-python.md](08-python.md), is written in native Bangla script rather than Banglish — see the note in that file for why.
+- Bangla-speaking beginners starting DevOps from zero
+- Self-taught learners who find English-only infrastructure documentation difficult at first
+- Learners who want concept explanations beside real commands and configuration
+- Anyone following the companion [DevOps 180 Days](https://github.com/kaziaiops/devops-180-days-program) roadmap
 
-## Chapters
+## Learning path
 
-| # | Topic | File |
-|---|-------|------|
+| # | Topic | Chapter |
+|---:|---|---|
 | 01 | Linux fundamentals | [01-linux.md](01-linux.md) |
 | 02 | Networking for DevOps | [02-networking.md](02-networking.md) |
 | 03 | Git | [03-git.md](03-git.md) |
@@ -21,21 +24,68 @@ One chapter, [08-python.md](08-python.md), is written in native Bangla script ra
 | 07 | CI/CD | [07-cicd.md](07-cicd.md) |
 | 08 | Python for DevOps | [08-python.md](08-python.md) |
 | 09 | Terraform | [09-terraform.md](09-terraform.md) |
-| 10 | Monitoring (Prometheus & Grafana) | [10-monitoring.md](10-monitoring.md) |
-| 11 | DataDog & Slack | [11-datadog-slack.md](11-datadog-slack.md) |
+| 10 | Monitoring — Prometheus & Grafana | [10-monitoring.md](10-monitoring.md) |
+| 11 | Datadog & Slack | [11-datadog-slack.md](11-datadog-slack.md) |
 | 12 | AWS | [12-aws.md](12-aws.md) |
 
-## How to use this
+> `08-python.md` currently uses native Bangla script. The rest of the main guide is Banglish; language consistency is tracked as an improvement item in the roadmap.
 
-Read chapters 01 through 12 in order if you're starting from zero — each one builds on ideas introduced earlier (Bash scripting assumes Linux, Terraform assumes AWS/networking concepts, and so on). If you already know some of these topics, jump straight to whichever chapter you need.
+## How to study each chapter
 
-Each chapter is self-contained: short explanations, real command/code examples, and practice-style callouts, written the way you'd explain it to a friend rather than as formal documentation.
+A productive chapter session should follow this loop:
+
+```text
+Read the concept
+      ↓
+Run the commands yourself
+      ↓
+Break something safely
+      ↓
+Troubleshoot it
+      ↓
+Complete a small lab
+      ↓
+Write down what you learned
+```
+
+Do not treat the repository as something to memorize. DevOps skill comes from operating systems, reading logs, changing configuration, diagnosing failures, and repeating the process.
+
+## Practical material
+
+The repository is being expanded beyond long-form notes:
+
+- [`labs/`](labs/) — guided hands-on exercises
+- [`cheatsheets/`](cheatsheets/) — compact command and concept references
+- [`quizzes/`](quizzes/) — review questions and scenario prompts
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to improve explanations, examples, or corrections
+
+## Quality principles
+
+Examples added to this guide should aim to be:
+
+- **safe** — no destructive command without a clear warning
+- **reproducible** — steps should work from a documented starting point
+- **current** — prefer maintained tools and official documentation
+- **practical** — connect concepts to real operational tasks
+- **clear** — explain *why* a command or configuration is used
+- **honest about scope** — a chapter is a learning guide, not a replacement for official docs or production experience
+
+## Suggested companion roadmap
+
+Use **[DevOps 180 Days](https://github.com/kaziaiops/devops-180-days-program)** if you want a structured schedule with labs, project checkpoints, and portfolio milestones.
+
+## Contributing
+
+Corrections, clearer explanations, safer examples, labs, and diagrams are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## Author
 
-**Kazi Yousuf**
-GitHub: [@kaziaiops](https://github.com/kaziaiops)
+**Kazi Yousuf** — [@kaziaiops](https://github.com/kaziaiops)
 
 ## License
 
-This content is licensed under [CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0 International) — you're free to share and adapt it, with attribution.
+This learning content is licensed under [CC BY 4.0](LICENSE). You may share and adapt it with attribution.
+
+---
+
+> The goal is simple: make the first steps into DevOps less intimidating, then push learners toward hands-on practice and official documentation.
